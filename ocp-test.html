@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ElectroSense | Live Test</title>
+    <style>
+        body { margin: 0; background: #f4f7f6; font-family: 'Segoe UI', sans-serif; text-align: center; padding: 20px; }
+        .graph-card { background: white; padding: 25px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); margin-top: 20px; }
+        .graph-area { height: 200px; border-left: 2px solid #ddd; border-bottom: 2px solid #ddd; display: flex; align-items: flex-end; padding: 10px; gap: 4px; }
+        .bar { flex: 1; background: #0056b3; border-radius: 3px 3px 0 0; animation: grow 1s ease-out; }
+        @keyframes grow { from { height: 0; } }
+        .reading-box { margin: 30px 0; background: #0056b3; color: white; padding: 20px; border-radius: 20px; }
+        .reading-box h2 { margin: 0; font-size: 2rem; }
+        .status { color: #28a745; font-weight: bold; margin-bottom: 30px; display: block; }
+        .stop-btn { background: #ff4757; color: white; border: none; width: 100%; padding: 20px; border-radius: 15px; font-weight: bold; font-size: 1rem; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h3 style="color: #555;">OCP Measurement</h3>
+    <div class="graph-card">
+        <div class="graph-area">
+            <div class="bar" style="height: 30%"></div><div class="bar" style="height: 45%"></div><div class="bar" style="height: 80%"></div><div class="bar" style="height: 60%"></div><div class="bar" style="height: 50%"></div><div class="bar" style="height: 70%"></div>
+        </div>
+        <p style="font-size: 12px; color: #aaa; margin-top: 10px;">Real-time Potential Trend</p>
+    </div>
+
+    <div class="reading-box">
+        <p style="margin:0; opacity: 0.8;">Current OCP</p>
+        <h2>-10.3 mV</h2>
+    </div>
+
+    <span class="status">● SENSING ACTIVE</span>
+    <button class="stop-btn" onclick="location.href='dashboard.html'">STOP MEASUREMENT</button>
+</body>
+</html>
